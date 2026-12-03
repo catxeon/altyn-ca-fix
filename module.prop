@@ -1,0 +1,6 @@
+id=altyn-ca-fix
+name=Altyn-i Sectigo CA Fix (tmpfs)
+version=v1.0
+versionCode=1
+author=catxeon
+description=RAM-only tmpfs mount adding Sectigo Public Server Authentication CA DV R36 (0d0afc8d.0) to /apex/com.android.conscrypt/cacerts for Android 17 Conscrypt PQC fix.
